@@ -15,6 +15,10 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('email')->unique();
+<<<<<<< HEAD
+=======
+            $table->string('role')->default('staff'); // Kolom role untuk pembagian Admin & Staff
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->rememberToken();

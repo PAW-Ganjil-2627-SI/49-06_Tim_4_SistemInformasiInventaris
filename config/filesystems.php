@@ -41,7 +41,11 @@ return [
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),
+<<<<<<< HEAD
             'url' => env('APP_URL').'/storage',
+=======
+            'url' => rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'visibility' => 'public',
             'throw' => false,
             'report' => false,
