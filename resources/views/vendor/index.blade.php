@@ -29,7 +29,7 @@
 
     <nav class="navbar" style="text-align:center">
         <a href="{{ route('vendor.index') }}">Dashboard</a>
-        <a href="#">Barang</a>
+        <a href="{{ route('barang.index') }}">Barang</a>
         <a href="{{ route('vendor.index') }}">Vendor</a>
         <a href="#">Gudang</a>
     </nav>
@@ -41,6 +41,10 @@
 
             @if (session('success'))
             <p>{{ session('success') }}</p>
+            @endif
+
+            @if (session('error'))
+            <p style="color: red;">{{ session('error') }}</p>
             @endif
 
             @if ($errors->any())
@@ -77,17 +81,22 @@
                         <td>{{ $vendor->kontak }}</td>
                         <td>{{ $vendor->status }}</td>
                         <td>
+                            {{-- Tombol Edit tersedia untuk Admin dan Petugas --}}
                             <a href="{{ route('vendor.edit', $vendor->id) }}">
                                 Edit
                             </a>
 
-                            <form action="{{ route('vendor.destroy', $vendor->id) }}"
-                                method="POST"
-                                onsubmit="return confirm('Yakin ingin menghapus vendor ini?')">
-                                @csrf
-                                @method('DELETE')
-                                <button type="submit">Hapus</button>
-                            </form>
+                            {{-- Tombol Hapus hanya tersedia untuk Admin --}}
+                            @if (Auth::user()->role === 'admin')
+                                <form action="{{ route('vendor.destroy', $vendor->id) }}"
+                                    method="POST"
+                                    style="display:inline"
+                                    onsubmit="return confirm('Yakin ingin menghapus vendor ini?')">
+                                    @csrf
+                                    @method('DELETE')
+                                    <button type="submit">Hapus</button>
+                                </form>
+                            @endif
                         </td>
                     </tr>
                     @empty
