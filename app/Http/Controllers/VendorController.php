@@ -63,13 +63,19 @@ class VendorController extends Controller
             ->with('success', 'Vendor berhasil diperbarui.');
     }
 
-    // DELETE: menghapus vendor
-    public function destroy(Vendor $vendor)
-    {
-        $vendor->delete();
-
+    // DELETE: menghapus vendor (khusus admin)
+public function destroy(Vendor $vendor)
+{
+    if (auth()->user()->role !== 'admin') {
         return redirect()
             ->route('vendor.index')
-            ->with('success', 'Vendor berhasil dihapus.');
+            ->with('error', 'Anda tidak memiliki akses untuk menghapus vendor.');
     }
+
+    $vendor->delete();
+
+    return redirect()
+        ->route('vendor.index')
+        ->with('success', 'Vendor berhasil dihapus.');
+}
 }

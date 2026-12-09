@@ -3,7 +3,11 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\VendorController;
+<<<<<<< HEAD
 use App\Http\Controllers\VehicleAssetController;
+=======
+use App\Http\Controllers\BarangController;
+>>>>>>> origin/main
 
 // Halaman awal
 Route::get('/', function () {
@@ -39,9 +43,13 @@ Route::middleware('auth')->group(function () {
     // CRUD Vendor
     Route::resource('vendor', VendorController::class)
         ->except(['show']);
+ HEAD
 
     Route::resource('vendor', VendorController::class)
         ->except(['show']);
 
     Route::resource('kendaraan', VehicleAssetController::class);
+    
+    // CRUD Barang
+origin/main
 });
