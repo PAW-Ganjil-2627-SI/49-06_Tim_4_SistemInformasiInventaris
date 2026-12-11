@@ -26,13 +26,14 @@
         </div>
     </header>
 
-
     <nav class="navbar" style="text-align:center">
-        <a href="{{ route('vendor.index') }}">Dashboard</a>
+        <a href="{{ route('dashboard') }}">Dashboard</a>
         <a href="{{ route('barang.index') }}">Barang</a>
         <a href="{{ route('vendor.index') }}">Vendor</a>
-        <a href="#">Gudang</a>
+        <a href="{{ route('vehicle_asset.daftar_kendaraan') }}">Armada</a>
+        <a href="{{ route('rak.index') }}">Gudang</a>
     </nav>
+
 
     <main>
         <section>

@@ -1,94 +1,5 @@
 <!DOCTYPE html>
 <html lang="id">
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registrasi - Sistem Inventaris</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
-</head>
-
-<body>
-    <main>
-        <section>
-            <h1>Registrasi Akun</h1>
-            <p>Buat akun baru untuk menggunakan aplikasi.</p>
-
-            @if ($errors->any())
-            <ul>
-                @foreach ($errors->all() as $error)
-                <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-            @endif
-
-            <form action="{{ route('register.process') }}" method="POST">
-                @csrf
-
-                <div>
-                    <label for="name">Nama Lengkap</label>
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        value="{{ old('name') }}"
-                        autocomplete="name"
-                        required>
-                </div>
-
-                <div>
-                    <label for="email">Email</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        value="{{ old('email') }}"
-                        autocomplete="email"
-                        required>
-                </div>
-
-                <div>
-                    <label for="password">Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        autocomplete="new-password"
-                        minlength="8"
-                        required>
-                </div>
-
-                <div>
-                    <label for="password_confirmation">
-                        Konfirmasi Password
-                    </label>
-                    <input
-                        type="password"
-                        id="password_confirmation"
-                        name="password_confirmation"
-                        autocomplete="new-password"
-                        minlength="8"
-                        required>
-                </div>
-
-                <button type="submit">Daftar</button>
-            </form>
-
-            <p>
-                Sudah punya akun?
-                <a href="{{ route('login') }}">
-                    Login di sini
-                </a>
-            </p>
-        </section>
-    </main>
-</body>
-
-=======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -161,7 +72,7 @@
                 </div>
             @endif
 
-            <form method="POST" action="{{ route('register') }}">
+            <form method="POST" action="{{ route('register.process') }}">
                 @csrf
 
                 <!-- Name -->
@@ -236,8 +147,4 @@
         </div>
     </div>
 </body>
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 </html>

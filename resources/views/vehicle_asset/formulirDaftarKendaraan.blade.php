@@ -9,7 +9,7 @@
 <body>
     <nav class="nav2">
         <a href="{{ route('vehicle_asset.daftar_kendaraan') }}">Kembali</a>
-        <a href="{{ route('Beranda.index') }}">Home</a>
+        <a href="{{ route('dashboard') }}">Dashboard</a>
     </nav>
 
     <header class="headerForm">

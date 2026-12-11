@@ -24,19 +24,8 @@ return [
     | used by your application. An example configuration is provided for
     | each backend supported by Laravel. You're also free to add more.
     |
-<<<<<<< HEAD
-<<<<<<< HEAD
-    | Drivers: "sync", "database", "beanstalkd", "sqs", "redis", "null"
-=======
     | Drivers: "sync", "database", "beanstalkd", "sqs", "redis",
-    |          "deferred", "background", "failover", "null"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
-    | Drivers: "sync", "database", "beanstalkd", "sqs", "redis",
-    |          "deferred", "background", "failover", "null"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-    |
-    */
+    |          "deferred", "background", "failover", "null"    */
 
     'connections' => [
 
@@ -82,11 +71,6 @@ return [
             'after_commit' => false,
         ],
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         'deferred' => [
             'driver' => 'deferred',
         ],
@@ -102,13 +86,7 @@ return [
                 'deferred',
             ],
         ],
-
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     ],
-
     /*
     |--------------------------------------------------------------------------
     | Job Batching

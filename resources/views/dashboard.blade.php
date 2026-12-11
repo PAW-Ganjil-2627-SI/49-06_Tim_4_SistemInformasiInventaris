@@ -31,6 +31,16 @@
             margin-bottom: 20px;
         }
 
+        .gudang-module-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+        }
+
+        .gudang-module-card {
+            margin-bottom: 0;
+        }
+
         .gudang-card-row {
             display: flex;
             align-items: center;
@@ -111,17 +121,31 @@
                 </div>
             </div>
 
-            <div class="gudang-card">
-                <h2 class="gudang-card-title">Menu Utama Gudang</h2>
-                <p class="gudang-card-desc" style="margin-bottom: 16px;">
-                    Akses modul pengelolaan inventaris rak gudang tugasmu di sini:
-                </p>
-                <a href="{{ url('/rak') }}" class="btn-gudang-primary">KELOLA RAK GUDANG</a>
+            <div class="gudang-module-grid">
+                <section class="gudang-card gudang-module-card">
+                    <h2 class="gudang-card-title">Barang</h2>
+                    <p class="gudang-card-desc" style="margin-bottom: 16px;">Kelola data barang inventaris.</p>
+                    <a href="{{ route('barang.index') }}" class="btn-gudang-primary">BUKA BARANG</a>
+                </section>
+
+                <section class="gudang-card gudang-module-card">
+                    <h2 class="gudang-card-title">Vendor</h2>
+                    <p class="gudang-card-desc" style="margin-bottom: 16px;">Kelola data vendor dan supplier.</p>
+                    <a href="{{ route('vendor.index') }}" class="btn-gudang-primary">BUKA VENDOR</a>
+                </section>
+
+                <section class="gudang-card gudang-module-card">
+                    <h2 class="gudang-card-title">Armada</h2>
+                    <p class="gudang-card-desc" style="margin-bottom: 16px;">Kelola data kendaraan gudang.</p>
+                    <a href="{{ route('vehicle_asset.daftar_kendaraan') }}" class="btn-gudang-primary">BUKA ARMADA</a>
+                </section>
+
+                <section class="gudang-card gudang-module-card">
+                    <h2 class="gudang-card-title">Rak Gudang</h2>
+                    <p class="gudang-card-desc" style="margin-bottom: 16px;">Kelola lokasi dan status rak gudang.</p>
+                    <a href="{{ route('rak.index') }}" class="btn-gudang-primary">BUKA RAK GUDANG</a>
+                </section>
             </div>
         </div>
     </div>
-<<<<<<< HEAD
-</x-app-layout>x
-=======
 </x-app-layout>
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

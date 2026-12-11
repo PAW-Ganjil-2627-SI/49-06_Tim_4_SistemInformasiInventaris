@@ -8,7 +8,7 @@
 </head>
 <body>
     <nav class="nav2">
-        <a href="{{ route('Beranda.index') }}">Beranda</a>
+        <a href="{{ route('dashboard') }}">Dashboard</a>
         <a href="{{ route('vehicle_asset.daftar_kendaraan') }}">Daftar Kendaraan</a>
         <form action="{{ route('logout') }}" method="POST" style="display:inline">
             @csrf

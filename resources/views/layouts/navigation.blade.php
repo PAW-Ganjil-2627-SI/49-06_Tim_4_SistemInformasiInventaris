@@ -16,6 +16,18 @@
                         {{ __('Dashboard') }}
                     </x-nav-link>
 
+                    <x-nav-link :href="route('barang.index')" :active="request()->routeIs('barang.*')">
+                        {{ __('Barang') }}
+                    </x-nav-link>
+
+                    <x-nav-link :href="route('vendor.index')" :active="request()->routeIs('vendor.*')">
+                        {{ __('Vendor') }}
+                    </x-nav-link>
+
+                    <x-nav-link :href="route('vehicle_asset.daftar_kendaraan')" :active="request()->routeIs('vehicle_asset.*')">
+                        {{ __('Armada') }}
+                    </x-nav-link>
+
                     <x-nav-link :href="route('rak.index')" :active="request()->routeIs('rak.*')">
                         {{ __('Rak Gudang') }}
                     </x-nav-link>
@@ -51,6 +63,18 @@
         <div class="pt-2 pb-3 space-y-1">
             <x-responsive-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                 {{ __('Dashboard') }}
+            </x-responsive-nav-link>
+
+            <x-responsive-nav-link :href="route('barang.index')" :active="request()->routeIs('barang.*')">
+                {{ __('Barang') }}
+            </x-responsive-nav-link>
+
+            <x-responsive-nav-link :href="route('vendor.index')" :active="request()->routeIs('vendor.*')">
+                {{ __('Vendor') }}
+            </x-responsive-nav-link>
+
+            <x-responsive-nav-link :href="route('vehicle_asset.daftar_kendaraan')" :active="request()->routeIs('vehicle_asset.*')">
+                {{ __('Armada') }}
             </x-responsive-nav-link>
 
             <x-responsive-nav-link :href="route('rak.index')" :active="request()->routeIs('rak.*')">

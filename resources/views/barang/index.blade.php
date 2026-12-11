@@ -27,6 +27,7 @@
 
     <div style="margin-bottom: 20px;">
         <a href="{{ route('barang.create') }}">+ Tambah Barang</a>
+        <a href="{{ route('dashboard') }}" style="margin-left: 15px;">Kembali ke Dashboard</a>
 
         <form action="{{ route('logout') }}" method="POST" style="display:inline; margin-left: 15px;">
             @csrf

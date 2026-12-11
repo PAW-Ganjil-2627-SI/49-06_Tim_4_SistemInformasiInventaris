@@ -16,8 +16,13 @@ class CheckRole
         }
 
         $user = Auth::user();
+        $userRole = strtolower(trim((string) $user->role));
+        $allowedRoles = array_map(
+            static fn (string $role): string => strtolower(trim($role)),
+            $roles
+        );
 
-        if (in_array($user->role, $roles)) {
+        if (in_array($userRole, $allowedRoles, true)) {
             return $next($request);
         }
 

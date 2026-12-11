@@ -17,6 +17,9 @@
                 <div class="flex items-center space-x-6">
                     <a href="{{ route('dashboard') }}" class="font-bold text-lg text-gray-800">Gudang</a>
                     <a href="{{ route('dashboard') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Dashboard</a>
+                    <a href="{{ route('barang.index') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Barang</a>
+                    <a href="{{ route('vendor.index') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Vendor</a>
+                    <a href="{{ route('vehicle_asset.daftar_kendaraan') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Armada</a>
                     <a href="{{ route('rak.index') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Rak Gudang</a>
                 </div>
                 <div class="flex items-center space-x-4">
