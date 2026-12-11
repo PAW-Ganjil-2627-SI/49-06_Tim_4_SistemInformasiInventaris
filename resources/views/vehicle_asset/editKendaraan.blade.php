@@ -24,23 +24,34 @@
         @method('PUT')
 
         <div class="labelForm">
-            <label for="kondisi">Kondisi:</label>
-            <input type="text" id="kondisi" name="kondisi" maxlength="120" required
-                   value="{{ old('kondisi', $vehicle_asset->Kondisi) }}">
-            @error('kondisi')
-                <p class="message error" role="alert">{{ $message }}</p>
+            <label for="Kondisi">Kondisi:</label>
+            <input type="text"
+                id="Kondisi"
+                name="Kondisi"
+                maxlength="120"
+                required
+                value="{{ old('Kondisi', $vehicle_asset->Kondisi) }}">
+
+            @error('Kondisi')
+                <p class="message error">{{ $message }}</p>
             @enderror
         </div>
 
         <div class="labelForm">
-            <label for="tanggalPerawatan">Tanggal Akhir Perawatan:</label>
-            <input type="date" id="tanggalPerawatan" name="tanggalPerawatan" required
-                   value="{{ old('tanggalPerawatan', $vehicle_asset->Tanggal_Akhir_Perawatan?->format('Y-m-d')) }}">
-            @error('tanggalPerawatan')
-                <p class="message error" role="alert">{{ $message }}</p>
+            <label for="Tanggal_Akhir_Perawatan">
+                Tanggal Akhir Perawatan:
+            </label>
+
+            <input type="date"
+                id="Tanggal_Akhir_Perawatan"
+                name="Tanggal_Akhir_Perawatan"
+                required
+                value="{{ old('Tanggal_Akhir_Perawatan', $vehicle_asset->Tanggal_Akhir_Perawatan?->format('Y-m-d')) }}">
+
+            @error('Tanggal_Akhir_Perawatan')
+                <p class="message error">{{ $message }}</p>
             @enderror
         </div>
-
         <button type="submit">Simpan Perubahan</button>
         <a class="button-link secondary" href="{{ route('vehicle_asset.daftar_kendaraan') }}">Batal</a>
     </form>

@@ -1,22 +1,21 @@
+
 <?php
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\VendorController;
-use App\Http\Controllers\VehicleAssetController;
 use App\Http\Controllers\BarangController;
+use App\Http\Controllers\VehicleAssetController;
+use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\RakController;
 
 // Halaman awal
 Route::get('/', function () {
     return redirect()->route('login');
 });
 
-// Route untuk pengguna yang belum login
+// Login dan Register
 Route::middleware('guest')->group(function () {
-
-    // Login
     Route::get('/login', [AuthController::class, 'showLogin'])
         ->name('login');
 
@@ -24,7 +23,6 @@ Route::middleware('guest')->group(function () {
         ->middleware('throttle:5,1')
         ->name('login.process');
 
-    // Registrasi
     Route::get('/register', [AuthController::class, 'showRegister'])
         ->name('register');
 
@@ -32,56 +30,63 @@ Route::middleware('guest')->group(function () {
         ->name('register.process');
 });
 
-// Route untuk pengguna yang sudah login
+// Halaman setelah login
 Route::middleware('auth')->group(function () {
 
     // Logout
     Route::post('/logout', [AuthController::class, 'logout'])
         ->name('logout');
 
-    // CRUD Vendor
-    Route::resource('vendor', VendorController::class)
-        ->except(['show']);
+    // Dashboard
+    Route::get('/dashboard', function () {
+        return view('dashboard');
+    })->name('dashboard');
 
-    // CRUD Barang
+    // Profile dari Laravel Breeze
+    Route::get('/profile', [ProfileController::class, 'edit'])
+        ->name('profile.edit');
+
+    Route::patch('/profile', [ProfileController::class, 'update'])
+        ->name('profile.update');
+
+    Route::delete('/profile', [ProfileController::class, 'destroy'])
+        ->name('profile.destroy');
+
+    // Modul Barang
     Route::resource('barang', BarangController::class)
         ->except(['show']);
 
-    // CRUD Armada Operasional
-    Route::resource('kendaraan', VehicleAssetController::class);
-});
-=======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-use App\Http\Controllers\ProfileController;
-use App\Http\Controllers\RakController;
-use Illuminate\Support\Facades\Route;
+    // Modul Vendor
+    Route::resource('vendor', VendorController::class)
+        ->except(['show']);
 
-Route::get('/', function () {
-    return view('welcome');
-});
+    // Modul Armada
+    Route::get('/kendaraan', [VehicleAssetController::class, 'daftarKendaraan'])
+        ->name('vehicle_asset.daftar_kendaraan');
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
+    Route::get('/kendaraan/tambah', [VehicleAssetController::class, 'tambahBaru'])
+        ->name('vehicle_asset.tambahBaru');
 
-Route::middleware('auth')->group(function () {
-    // Rute Profile bawaan Breeze
-    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
-    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
-    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
+    Route::post('/kendaraan', [VehicleAssetController::class, 'simpanBaru'])
+        ->name('vehicle_asset.simpanBaru');
 
-    // Hak akses Lihat, Tambah, Ubah untuk Admin & Staff (kecuali destroy)
-    Route::resource('rak', RakController::class)->except(['destroy']);
+    Route::get('/kendaraan/{vehicle_asset}/edit', [VehicleAssetController::class, 'editKendaraan'])
+        ->name('vehicle_asset.editKendaraan');
 
-    // Hak akses Hapus KHUSUS ADMIN
+    Route::put('/kendaraan/{vehicle_asset}', [VehicleAssetController::class, 'update'])
+        ->name('vehicle_asset.update');
+
+    Route::delete('/kendaraan/{vehicle_asset}', [VehicleAssetController::class, 'destroy'])
+        ->name('vehicle_asset.hapusKendaraan');
+
+    // Modul Rak: Admin dan Petugas
+    Route::middleware('role:admin,petugas')->group(function () {
+        Route::resource('rak', RakController::class)
+    ->except(['show', 'destroy']);
+    });
+
+    // Hapus Rak: khusus Admin
     Route::delete('/rak/{rak}', [RakController::class, 'destroy'])
         ->middleware('role:admin')
         ->name('rak.destroy');
 });
-
-require __DIR__.'/auth.php';
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
