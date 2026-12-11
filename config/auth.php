@@ -1,6 +1,11 @@
 <?php
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+use App\Models\User;
+
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 use App\Models\User;
 
@@ -68,7 +73,11 @@ return [
         'users' => [
             'driver' => 'eloquent',
 <<<<<<< HEAD
+<<<<<<< HEAD
             'model' => env('AUTH_MODEL', App\Models\User::class),
+=======
+            'model' => env('AUTH_MODEL', User::class),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'model' => env('AUTH_MODEL', User::class),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -114,7 +123,11 @@ return [
     |--------------------------------------------------------------------------
     |
 <<<<<<< HEAD
+<<<<<<< HEAD
     | Here you may define the amount of seconds before a password confirmation
+=======
+    | Here you may define the number of seconds before a password confirmation
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     | Here you may define the number of seconds before a password confirmation
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

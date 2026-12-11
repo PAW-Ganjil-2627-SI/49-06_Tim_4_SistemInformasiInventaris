@@ -28,7 +28,12 @@ return [
     |
     | Supported drivers: "array", "database", "file", "memcached",
 <<<<<<< HEAD
+<<<<<<< HEAD
     |                    "redis", "dynamodb", "octane", "null"
+=======
+    |                    "redis", "dynamodb", "octane",
+    |                    "failover", "null"
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     |                    "redis", "dynamodb", "octane",
     |                    "failover", "null"
@@ -96,7 +101,10 @@ return [
         ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         'failover' => [
             'driver' => 'failover',
             'stores' => [
@@ -105,6 +113,9 @@ return [
             ],
         ],
 
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     ],
 
@@ -120,7 +131,11 @@ return [
     */
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     'prefix' => env('CACHE_PREFIX', Str::slug(env('APP_NAME', 'laravel'), '_').'_cache_'),
+=======
+    'prefix' => env('CACHE_PREFIX', Str::slug((string) env('APP_NAME', 'laravel')).'-cache-'),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     'prefix' => env('CACHE_PREFIX', Str::slug((string) env('APP_NAME', 'laravel')).'-cache-'),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

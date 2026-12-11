@@ -2,6 +2,10 @@
 
 use Illuminate\Support\Str;
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+use Pdo\Mysql;
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 use Pdo\Mysql;
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -45,6 +49,10 @@ return [
             'journal_mode' => null,
             'synchronous' => null,
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+            'transaction_mode' => 'DEFERRED',
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'transaction_mode' => 'DEFERRED',
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -67,7 +75,11 @@ return [
             'engine' => null,
             'options' => extension_loaded('pdo_mysql') ? array_filter([
 <<<<<<< HEAD
+<<<<<<< HEAD
                 PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+=======
+                (PHP_VERSION_ID >= 80500 ? Mysql::ATTR_SSL_CA : PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                 (PHP_VERSION_ID >= 80500 ? Mysql::ATTR_SSL_CA : PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -91,7 +103,11 @@ return [
             'engine' => null,
             'options' => extension_loaded('pdo_mysql') ? array_filter([
 <<<<<<< HEAD
+<<<<<<< HEAD
                 PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+=======
+                (PHP_VERSION_ID >= 80500 ? Mysql::ATTR_SSL_CA : PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                 (PHP_VERSION_ID >= 80500 ? Mysql::ATTR_SSL_CA : PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -111,7 +127,11 @@ return [
             'prefix_indexes' => true,
             'search_path' => 'public',
 <<<<<<< HEAD
+<<<<<<< HEAD
             'sslmode' => 'prefer',
+=======
+            'sslmode' => env('DB_SSLMODE', 'prefer'),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'sslmode' => env('DB_SSLMODE', 'prefer'),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -168,7 +188,11 @@ return [
         'options' => [
             'cluster' => env('REDIS_CLUSTER', 'redis'),
 <<<<<<< HEAD
+<<<<<<< HEAD
             'prefix' => env('REDIS_PREFIX', Str::slug(env('APP_NAME', 'laravel'), '_').'_database_'),
+=======
+            'prefix' => env('REDIS_PREFIX', Str::slug((string) env('APP_NAME', 'laravel')).'-database-'),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'prefix' => env('REDIS_PREFIX', Str::slug((string) env('APP_NAME', 'laravel')).'-database-'),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -183,11 +207,17 @@ return [
             'port' => env('REDIS_PORT', '6379'),
             'database' => env('REDIS_DB', '0'),
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'max_retries' => env('REDIS_MAX_RETRIES', 3),
             'backoff_algorithm' => env('REDIS_BACKOFF_ALGORITHM', 'decorrelated_jitter'),
             'backoff_base' => env('REDIS_BACKOFF_BASE', 100),
             'backoff_cap' => env('REDIS_BACKOFF_CAP', 1000),
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         ],
 
@@ -199,11 +229,17 @@ return [
             'port' => env('REDIS_PORT', '6379'),
             'database' => env('REDIS_CACHE_DB', '1'),
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'max_retries' => env('REDIS_MAX_RETRIES', 3),
             'backoff_algorithm' => env('REDIS_BACKOFF_ALGORITHM', 'decorrelated_jitter'),
             'backoff_base' => env('REDIS_BACKOFF_BASE', 100),
             'backoff_cap' => env('REDIS_BACKOFF_CAP', 1000),
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         ],
 

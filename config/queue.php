@@ -25,7 +25,12 @@ return [
     | each backend supported by Laravel. You're also free to add more.
     |
 <<<<<<< HEAD
+<<<<<<< HEAD
     | Drivers: "sync", "database", "beanstalkd", "sqs", "redis", "null"
+=======
+    | Drivers: "sync", "database", "beanstalkd", "sqs", "redis",
+    |          "deferred", "background", "failover", "null"
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     | Drivers: "sync", "database", "beanstalkd", "sqs", "redis",
     |          "deferred", "background", "failover", "null"
@@ -78,7 +83,10 @@ return [
         ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         'deferred' => [
             'driver' => 'deferred',
         ],
@@ -95,6 +103,9 @@ return [
             ],
         ],
 
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     ],
 

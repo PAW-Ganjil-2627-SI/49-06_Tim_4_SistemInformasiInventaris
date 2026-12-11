@@ -3,6 +3,10 @@
 namespace Database\Factories;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+use App\Models\User;
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 use App\Models\User;
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -12,7 +16,11 @@ use Illuminate\Support\Str;
 
 /**
 <<<<<<< HEAD
+<<<<<<< HEAD
  * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\User>
+=======
+ * @extends Factory<User>
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
  * @extends Factory<User>
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

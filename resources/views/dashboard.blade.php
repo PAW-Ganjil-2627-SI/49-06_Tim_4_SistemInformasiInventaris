@@ -120,4 +120,8 @@
             </div>
         </div>
     </div>
+<<<<<<< HEAD
 </x-app-layout>x
+=======
+</x-app-layout>
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

@@ -16,13 +16,19 @@ return [
 
     'postmark' => [
 <<<<<<< HEAD
+<<<<<<< HEAD
         'token' => env('POSTMARK_TOKEN'),
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         'key' => env('POSTMARK_API_KEY'),
     ],
 
     'resend' => [
         'key' => env('RESEND_API_KEY'),
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     ],
 
@@ -33,10 +39,13 @@ return [
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     'resend' => [
         'key' => env('RESEND_KEY'),
     ],
 
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     'slack' => [

@@ -14,8 +14,13 @@ return [
     | persist session data. Database storage is a great default choice.
     |
 <<<<<<< HEAD
+<<<<<<< HEAD
     | Supported: "file", "cookie", "database", "apc",
     |            "memcached", "redis", "dynamodb", "array"
+=======
+    | Supported: "file", "cookie", "database", "memcached",
+    |            "redis", "dynamodb", "array"
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     | Supported: "file", "cookie", "database", "memcached",
     |            "redis", "dynamodb", "array"
@@ -103,7 +108,11 @@ return [
     | between requests. This must match one of your defined cache stores.
     |
 <<<<<<< HEAD
+<<<<<<< HEAD
     | Affects: "apc", "dynamodb", "memcached", "redis"
+=======
+    | Affects: "dynamodb", "memcached", "redis"
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     | Affects: "dynamodb", "memcached", "redis"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -139,7 +148,11 @@ return [
     'cookie' => env(
         'SESSION_COOKIE',
 <<<<<<< HEAD
+<<<<<<< HEAD
         Str::slug(env('APP_NAME', 'laravel'), '_').'_session'
+=======
+        Str::slug((string) env('APP_NAME', 'laravel')).'-session'
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
         Str::slug((string) env('APP_NAME', 'laravel')).'-session'
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -166,7 +179,11 @@ return [
     | This value determines the domain and subdomains the session cookie is
     | available to. By default, the cookie will be available to the root
 <<<<<<< HEAD
+<<<<<<< HEAD
     | domain and all subdomains. Typically, this shouldn't be changed.
+=======
+    | domain without subdomains. Typically, this shouldn't be changed.
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     | domain without subdomains. Typically, this shouldn't be changed.
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

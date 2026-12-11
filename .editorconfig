@@ -15,7 +15,11 @@ trim_trailing_whitespace = false
 indent_size = 2
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 [docker-compose.yml]
+=======
+[compose.yaml]
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 [compose.yaml]
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

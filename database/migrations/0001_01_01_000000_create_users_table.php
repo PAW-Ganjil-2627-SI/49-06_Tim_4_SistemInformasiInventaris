@@ -16,6 +16,10 @@ return new class extends Migration
             $table->string('name');
             $table->string('email')->unique();
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+            $table->string('role')->default('staff'); // Kolom role untuk pembagian Admin & Staff
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             $table->string('role')->default('staff'); // Kolom role untuk pembagian Admin & Staff
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

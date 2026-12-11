@@ -47,7 +47,11 @@ return [
             'password' => env('MAIL_PASSWORD'),
             'timeout' => null,
 <<<<<<< HEAD
+<<<<<<< HEAD
             'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url(env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
+=======
+            'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -90,6 +94,10 @@ return [
                 'log',
             ],
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+            'retry_after' => 60,
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'retry_after' => 60,
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -102,6 +110,10 @@ return [
                 'postmark',
             ],
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+            'retry_after' => 60,
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             'retry_after' => 60,
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -123,7 +135,11 @@ return [
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
 <<<<<<< HEAD
+<<<<<<< HEAD
         'name' => env('MAIL_FROM_NAME', 'Example'),
+=======
+        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

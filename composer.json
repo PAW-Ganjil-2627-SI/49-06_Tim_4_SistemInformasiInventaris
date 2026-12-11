@@ -9,6 +9,10 @@
         "php": "^8.2",
         "laravel/framework": "^12.0",
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+        "laravel/sanctum": "^4.0",
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
         "laravel/sanctum": "^4.0",
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -17,6 +21,7 @@
     "require-dev": {
         "fakerphp/faker": "^1.23",
 <<<<<<< HEAD
+<<<<<<< HEAD
         "laravel/pail": "^1.2.2",
         "laravel/pint": "^1.13",
         "laravel/sail": "^1.41",
@@ -24,6 +29,8 @@
         "nunomaduro/collision": "^8.6",
         "phpunit/phpunit": "^11.5.3"
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         "laravel/breeze": "^2.4",
         "laravel/pail": "^1.2.2",
         "laravel/pint": "^1.24",
@@ -31,6 +38,9 @@
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
         "phpunit/phpunit": "^11.5.50"
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     },
     "autoload": {
@@ -47,7 +57,10 @@
     },
     "scripts": {
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         "setup": [
             "composer install",
             "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
@@ -64,6 +77,9 @@
             "@php artisan config:clear --ansi",
             "@php artisan test"
         ],
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         "post-autoload-dump": [
             "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
@@ -81,6 +97,7 @@
             "@php artisan migrate --graceful --ansi"
         ],
 <<<<<<< HEAD
+<<<<<<< HEAD
         "dev": [
             "Composer\\Config::disableProcessTimeout",
             "npx concurrently -c \"#93c5fd,#c4b5fd,#fb7185,#fdba74\" \"php artisan serve\" \"php artisan queue:listen --tries=1\" \"php artisan pail --timeout=0\" \"npm run dev\" --names=server,queue,logs,vite"
@@ -91,11 +108,16 @@
             "dev-master": "12.x-dev"
         },
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         "pre-package-uninstall": [
             "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
         ]
     },
     "extra": {
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
         "laravel": {
             "dont-discover": []
@@ -111,7 +133,11 @@
         }
     },
 <<<<<<< HEAD
+<<<<<<< HEAD
     "minimum-stability": "dev",
+=======
+    "minimum-stability": "stable",
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     "minimum-stability": "stable",
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

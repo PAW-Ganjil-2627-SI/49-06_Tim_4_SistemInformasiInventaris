@@ -1,6 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 /.phpunit.cache
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 *.log
 .DS_Store
 .env
@@ -15,6 +18,9 @@
 /.vscode
 /.zed
 /auth.json
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 /node_modules
 /public/build
@@ -23,6 +29,7 @@
 /storage/*.key
 /storage/pail
 /vendor
+<<<<<<< HEAD
 <<<<<<< HEAD
 .env
 .env.backup
@@ -39,6 +46,11 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+=======
+Homestead.json
+Homestead.yaml
+Thumbs.db
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 Homestead.json
 Homestead.yaml

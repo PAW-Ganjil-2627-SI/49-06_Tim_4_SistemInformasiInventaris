@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 <head>
     <meta charset="UTF-8">
@@ -65,6 +66,8 @@
 </body>
 
 =======
+=======
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -205,5 +208,8 @@
         </div>
     </div>
 </body>
+<<<<<<< HEAD
+>>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
+=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 </html>
