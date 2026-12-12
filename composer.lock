@@ -5,11 +5,7 @@
         "This file is @generated automatically"
     ],
 <<<<<<< HEAD
-<<<<<<< HEAD
     "content-hash": "d8f67b824a1bf31c8999ead558d9b485",
-=======
-    "content-hash": "ee0a39521d77ee38e18a6bea9f3ff1b6",
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     "content-hash": "ee0a39521d77ee38e18a6bea9f3ff1b6",
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -226,7 +222,6 @@
         {
             "name": "doctrine/inflector",
 <<<<<<< HEAD
-<<<<<<< HEAD
             "version": "2.1.0",
             "source": {
                 "type": "git",
@@ -238,8 +233,6 @@
                 "url": "https://api.github.com/repos/doctrine/inflector/zipball/6d6c96277ea252fc1304627204c3d5e6e15faa3b",
                 "reference": "6d6c96277ea252fc1304627204c3d5e6e15faa3b",
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "version": "2.1.1",
             "source": {
                 "type": "git",
@@ -250,9 +243,6 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/doctrine/inflector/zipball/46351b6812b7b6d52b82c3efa5dfb786a198ec88",
                 "reference": "46351b6812b7b6d52b82c3efa5dfb786a198ec88",
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
                 "shasum": ""
             },
@@ -261,11 +251,7 @@
             },
             "require-dev": {
 <<<<<<< HEAD
-<<<<<<< HEAD
                 "doctrine/coding-standard": "^12.0 || ^13.0",
-=======
-                "doctrine/coding-standard": "^12.0 || ^14.0",
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                 "doctrine/coding-standard": "^12.0 || ^14.0",
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -323,11 +309,7 @@
             "support": {
                 "issues": "https://github.com/doctrine/inflector/issues",
 <<<<<<< HEAD
-<<<<<<< HEAD
                 "source": "https://github.com/doctrine/inflector/tree/2.1.0"
-=======
-                "source": "https://github.com/doctrine/inflector/tree/2.1.1"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                 "source": "https://github.com/doctrine/inflector/tree/2.1.1"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -347,11 +329,7 @@
                 }
             ],
 <<<<<<< HEAD
-<<<<<<< HEAD
             "time": "2025-08-10T19:31:58+00:00"
-=======
-            "time": "2026-10-26T08:14:14+00:00"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             "time": "2026-10-26T08:14:14+00:00"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -698,7 +676,6 @@
         {
             "name": "guzzlehttp/guzzle",
 <<<<<<< HEAD
-<<<<<<< HEAD
             "version": "7.16.0",
             "source": {
                 "type": "git",
@@ -710,8 +687,6 @@
                 "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ffb62ec787050ae4fa9449cdd6b80335db69bda2",
                 "reference": "ffb62ec787050ae4fa9449cdd6b80335db69bda2",
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "version": "7.16.1",
             "source": {
                 "type": "git",
@@ -722,9 +697,6 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/guzzle/guzzle/zipball/81755d989b3007ca7f88a069857553cd08e7dc2e",
                 "reference": "81755d989b3007ca7f88a069857553cd08e7dc2e",
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
                 "shasum": ""
             },
@@ -825,11 +797,7 @@
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
 <<<<<<< HEAD
-<<<<<<< HEAD
                 "source": "https://github.com/guzzle/guzzle/tree/7.16.0"
-=======
-                "source": "https://github.com/guzzle/guzzle/tree/7.16.1"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                 "source": "https://github.com/guzzle/guzzle/tree/7.16.1"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -849,11 +817,7 @@
                 }
             ],
 <<<<<<< HEAD
-<<<<<<< HEAD
             "time": "2026-10-18T13:38:36+00:00"
-=======
-            "time": "2026-10-25T21:35:21+00:00"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             "time": "2026-10-25T21:35:21+00:00"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -1150,7 +1114,6 @@
         {
             "name": "laravel/framework",
 <<<<<<< HEAD
-<<<<<<< HEAD
             "version": "v12.70.1",
             "source": {
                 "type": "git",
@@ -1162,8 +1125,6 @@
                 "url": "https://api.github.com/repos/laravel/framework/zipball/e09fc54263d1a56cfe1709958fcbb22a4159b1e3",
                 "reference": "e09fc54263d1a56cfe1709958fcbb22a4159b1e3",
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "version": "v12.70.2",
             "source": {
                 "type": "git",
@@ -1174,9 +1135,6 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/framework/zipball/4dc928b47c05a2a96ba51c39d2bd7749b5ea332e",
                 "reference": "4dc928b47c05a2a96ba51c39d2bd7749b5ea332e",
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
                 "shasum": ""
             },
@@ -1387,11 +1345,7 @@
                 "source": "https://github.com/laravel/framework"
             },
 <<<<<<< HEAD
-<<<<<<< HEAD
             "time": "2026-10-21T12:55:36+00:00"
-=======
-            "time": "2026-10-27T14:07:51+00:00"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             "time": "2026-10-27T14:07:51+00:00"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -1456,10 +1410,7 @@
         },
         {
 <<<<<<< HEAD
-<<<<<<< HEAD
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "name": "laravel/sanctum",
             "version": "v4.5.0",
             "source": {
@@ -1524,9 +1475,6 @@
             "time": "2026-11-11T14:11:40+00:00"
         },
         {
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "name": "laravel/serializable-closure",
             "version": "v2.1.0",
@@ -2322,7 +2270,6 @@
         {
             "name": "nesbot/carbon",
 <<<<<<< HEAD
-<<<<<<< HEAD
             "version": "3.15.0",
             "source": {
                 "type": "git",
@@ -2334,8 +2281,6 @@
                 "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/217d38553209bdb44e01590d9e9a2e4df8354cce",
                 "reference": "217d38553209bdb44e01590d9e9a2e4df8354cce",
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "version": "3.15.1",
             "source": {
                 "type": "git",
@@ -2346,9 +2291,6 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
                 "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
                 "shasum": ""
             },
@@ -2443,11 +2385,7 @@
                 }
             ],
 <<<<<<< HEAD
-<<<<<<< HEAD
             "time": "2026-10-18T18:27:53+00:00"
-=======
-            "time": "2026-10-25T14:32:48+00:00"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             "time": "2026-10-25T14:32:48+00:00"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -6168,7 +6106,6 @@
         {
             "name": "vlucas/phpdotenv",
 <<<<<<< HEAD
-<<<<<<< HEAD
             "version": "v5.7.0",
             "source": {
                 "type": "git",
@@ -6180,8 +6117,6 @@
                 "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/301c07936b16d88628b126b01d082ba153cf4c40",
                 "reference": "301c07936b16d88628b126b01d082ba153cf4c40",
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "version": "v5.8.0",
             "source": {
                 "type": "git",
@@ -6192,9 +6127,6 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/96149103e62ac67e915f6d2ef59b72dee2e011e0",
                 "reference": "96149103e62ac67e915f6d2ef59b72dee2e011e0",
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
                 "shasum": ""
             },
@@ -6223,11 +6155,7 @@
                 },
                 "branch-alias": {
 <<<<<<< HEAD
-<<<<<<< HEAD
                     "dev-master": "5.6-dev"
-=======
-                    "dev-master": "5.8-dev"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                     "dev-master": "5.8-dev"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -6262,13 +6190,8 @@
             ],
             "support": {
 <<<<<<< HEAD
-<<<<<<< HEAD
                 "issues": "https://github.com/vlucas/phpdotenv/issues",
                 "source": "https://github.com/vlucas/phpdotenv/tree/v5.7.0"
-=======
-                "issues": "https://github.com/phpdotenv/phpdotenv/issues",
-                "source": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.0"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
                 "issues": "https://github.com/phpdotenv/phpdotenv/issues",
                 "source": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.0"
@@ -6285,11 +6208,7 @@
                 }
             ],
 <<<<<<< HEAD
-<<<<<<< HEAD
             "time": "2026-08-24T18:07:49+00:00"
-=======
-            "time": "2026-10-25T16:26:19+00:00"
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
             "time": "2026-10-25T16:26:19+00:00"
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -6561,10 +6480,7 @@
         },
         {
 <<<<<<< HEAD
-<<<<<<< HEAD
 =======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "name": "laravel/breeze",
             "version": "v2.4.2",
             "source": {
@@ -6626,9 +6542,6 @@
             "time": "2026-05-14T16:54:25+00:00"
         },
         {
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             "name": "laravel/pail",
             "version": "v1.2.7",
@@ -8806,11 +8719,7 @@
     ],
     "aliases": [],
 <<<<<<< HEAD
-<<<<<<< HEAD
     "minimum-stability": "dev",
-=======
-    "minimum-stability": "stable",
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     "minimum-stability": "stable",
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

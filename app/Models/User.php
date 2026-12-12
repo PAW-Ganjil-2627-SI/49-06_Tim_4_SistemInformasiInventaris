@@ -4,10 +4,6 @@ namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 <<<<<<< HEAD
-<<<<<<< HEAD
-=======
-use Database\Factories\UserFactory;
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 use Database\Factories\UserFactory;
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -18,11 +14,7 @@ use Illuminate\Notifications\Notifiable;
 class User extends Authenticatable
 {
 <<<<<<< HEAD
-<<<<<<< HEAD
     /** @use HasFactory<\Database\Factories\UserFactory> */
-=======
-    /** @use HasFactory<UserFactory> */
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
     /** @use HasFactory<UserFactory> */
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
@@ -38,10 +30,7 @@ class User extends Authenticatable
         'email',
         'password',
 <<<<<<< HEAD
-<<<<<<< HEAD
         'role',
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
 =======
 >>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
     ];
