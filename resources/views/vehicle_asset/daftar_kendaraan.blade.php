@@ -8,7 +8,10 @@
 </head>
 <body>
     <nav class="nav2">
-        <a href="{{ route('Beranda.index') }}">Beranda</a>
+        <a href="{{ route('dashboard') }}">Beranda</a>
+        <a href="{{ route('rak.index') }}">Rak Gudang</a>
+        <a href="{{ route('barang.index') }}">Barang</a>
+        <a href="{{ route('vendor.index') }}">Vendor</a>
         <a href="{{ route('vehicle_asset.daftar_kendaraan') }}">Daftar Kendaraan</a>
         <form action="{{ route('logout') }}" method="POST" style="display:inline">
             @csrf
@@ -21,7 +24,7 @@
     </header>
 
     <div class="image2">
-        <img src="{{ asset('css/warehouse.jpg') }}" alt="Rak gudang">
+        <img src="{{ asset('images/bg-gudang.jpeg') }}" alt="Rak gudang">
     </div>
 
     <main class="section2">
@@ -83,8 +86,7 @@
     </main>
 
     <footer class="footer2">
-        <p>Temukan kantor kami di lokasi berikut</p>
-        <img src="{{ asset('css/mapKantor.png') }}" alt="Peta lokasi kantor">
+        <p>Sistem Inventaris | Modul Armada Operasional</p>
         <ul>
             <li>Rakrian Mahesa Arby</li>
             <li>102022530024</li>

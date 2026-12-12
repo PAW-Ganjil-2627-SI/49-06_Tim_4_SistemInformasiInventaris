@@ -9,7 +9,7 @@
 <body>
     <nav class="nav2">
         <a href="{{ route('vehicle_asset.daftar_kendaraan') }}">Kembali ke Vehicle Asset</a>
-        <a href="{{ route('Beranda.index') }}">Home</a>
+        <a href="{{ route('dashboard') }}">Home</a>
     </nav>
     <header class="headerForm">
         <h1 class="headingForm">Edit Data Kendaraan</h1>
@@ -24,19 +24,19 @@
         @method('PUT')
 
         <div class="labelForm">
-            <label for="kondisi">Kondisi:</label>
-            <input type="text" id="kondisi" name="kondisi" maxlength="120" required
-                   value="{{ old('kondisi', $vehicle_asset->Kondisi) }}">
-            @error('kondisi')
+            <label for="Kondisi">Kondisi:</label>
+            <input type="text" id="Kondisi" name="Kondisi" maxlength="120" required
+                   value="{{ old('Kondisi', $vehicle_asset->Kondisi) }}">
+            @error('Kondisi')
                 <p class="message error" role="alert">{{ $message }}</p>
             @enderror
         </div>
 
         <div class="labelForm">
-            <label for="tanggalPerawatan">Tanggal Akhir Perawatan:</label>
-            <input type="date" id="tanggalPerawatan" name="tanggalPerawatan" required
-                   value="{{ old('tanggalPerawatan', $vehicle_asset->Tanggal_Akhir_Perawatan?->format('Y-m-d')) }}">
-            @error('tanggalPerawatan')
+            <label for="Tanggal_Akhir_Perawatan">Tanggal Akhir Perawatan:</label>
+            <input type="date" id="Tanggal_Akhir_Perawatan" name="Tanggal_Akhir_Perawatan" required
+                   value="{{ old('Tanggal_Akhir_Perawatan', $vehicle_asset->Tanggal_Akhir_Perawatan?->format('Y-m-d')) }}">
+            @error('Tanggal_Akhir_Perawatan')
                 <p class="message error" role="alert">{{ $message }}</p>
             @enderror
         </div>

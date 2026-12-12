@@ -39,10 +39,9 @@ class RakController extends Controller
     public function store(Request $request)
     {
         $validator = Validator::make($request->all(), [
-            'kode_rak'  => 'required|string|max:50',
-            'nama_rak'  => 'required|string|max:100',
-            'lokasi'    => 'nullable|string|max:100',
-            'kapasitas' => 'nullable|integer|min:0',
+            'kode_rak' => 'required|string|max:50',
+            'zona'     => 'required|string|max:50',
+            'status'   => 'required|string|max:50',
         ]);
 
         if ($validator->fails()) {
@@ -53,7 +52,7 @@ class RakController extends Controller
             ], 422);
         }
 
-        $rak = Rak::create($request->all());
+        $rak = Rak::create($validator->validated());
 
         return response()->json([
             'success' => true,
@@ -74,10 +73,9 @@ class RakController extends Controller
         }
 
         $validator = Validator::make($request->all(), [
-            'kode_rak'  => 'sometimes|required|string|max:50',
-            'nama_rak'  => 'sometimes|required|string|max:100',
-            'lokasi'    => 'nullable|string|max:100',
-            'kapasitas' => 'nullable|integer|min:0',
+            'kode_rak' => 'sometimes|required|string|max:50',
+            'zona'     => 'sometimes|required|string|max:50',
+            'status'   => 'sometimes|required|string|max:50',
         ]);
 
         if ($validator->fails()) {
@@ -88,7 +86,7 @@ class RakController extends Controller
             ], 422);
         }
 
-        $rak->update($request->all());
+        $rak->update($validator->validated());
 
         return response()->json([
             'success' => true,

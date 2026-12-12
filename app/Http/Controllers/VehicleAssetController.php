@@ -75,6 +75,8 @@ class VehicleAssetController extends Controller
 
     public function update(Request $request, VehicleAsset $vehicle_asset)
     {
+        Gate::authorize('update', $vehicle_asset);
+
         $validated = $request->validate([
             'Kondisi' => ['required', 'string', 'max:120'],
             'Tanggal_Akhir_Perawatan' => ['required', 'date'],
@@ -82,13 +84,25 @@ class VehicleAssetController extends Controller
 
         $vehicle_asset->update($validated);
 
-        return response()->json($vehicle_asset);
+        if ($request->expectsJson()) {
+            return response()->json($vehicle_asset);
+        }
+
+        return redirect()->route('vehicle_asset.daftar_kendaraan')
+            ->with('success', 'Data kendaraan berhasil diperbarui.');
     }
 
-    public function destroy(VehicleAsset $vehicle_asset)
+    public function destroy(Request $request, VehicleAsset $vehicle_asset)
     {
+        Gate::authorize('delete', $vehicle_asset);
+
         $vehicle_asset->delete();
 
-        return response()->json(['message' => 'Data kendaraan berhasil dihapus.']);
+        if ($request->expectsJson()) {
+            return response()->json(['message' => 'Data kendaraan berhasil dihapus.']);
+        }
+
+        return redirect()->route('vehicle_asset.daftar_kendaraan')
+            ->with('success', 'Data kendaraan berhasil dihapus.');
     }
 }

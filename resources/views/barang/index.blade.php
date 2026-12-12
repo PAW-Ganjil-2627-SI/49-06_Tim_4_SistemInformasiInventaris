@@ -9,6 +9,14 @@
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 <body>
+    <nav style="margin-bottom: 16px;">
+        <a href="{{ route('dashboard') }}">Dashboard</a>
+        <a href="{{ route('rak.index') }}">Rak Gudang</a>
+        <a href="{{ route('barang.index') }}">Barang</a>
+        <a href="{{ route('vendor.index') }}">Vendor</a>
+        <a href="{{ route('vehicle_asset.daftar_kendaraan') }}">Kendaraan</a>
+    </nav>
+
     <h1>Katalog Barang</h1>
     <p>
     Login sebagai: {{ Auth::user()->email }}

@@ -114,14 +114,15 @@
             <div class="gudang-card">
                 <h2 class="gudang-card-title">Menu Utama Gudang</h2>
                 <p class="gudang-card-desc" style="margin-bottom: 16px;">
-                    Akses modul pengelolaan inventaris rak gudang tugasmu di sini:
+                    Akses seluruh modul pengelolaan sistem inventaris gudang di sini:
                 </p>
-                <a href="{{ url('/rak') }}" class="btn-gudang-primary">KELOLA RAK GUDANG</a>
+                <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                    <a href="{{ route('rak.index') }}" class="btn-gudang-primary">KELOLA RAK GUDANG</a>
+                    <a href="{{ route('barang.index') }}" class="btn-gudang-primary">KATALOG BARANG</a>
+                    <a href="{{ route('vendor.index') }}" class="btn-gudang-primary">DATA VENDOR</a>
+                    <a href="{{ route('vehicle_asset.daftar_kendaraan') }}" class="btn-gudang-primary">ARMADA OPERASIONAL</a>
+                </div>
             </div>
         </div>
     </div>
-<<<<<<< HEAD
-</x-app-layout>x
-=======
 </x-app-layout>
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)

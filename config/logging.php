@@ -54,15 +54,7 @@ return [
 
         'stack' => [
             'driver' => 'stack',
-<<<<<<< HEAD
-<<<<<<< HEAD
-            'channels' => explode(',', env('LOG_STACK', 'single')),
-=======
             'channels' => explode(',', (string) env('LOG_STACK', 'single')),
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
-            'channels' => explode(',', (string) env('LOG_STACK', 'single')),
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'ignore_exceptions' => false,
         ],
 
@@ -84,15 +76,7 @@ return [
         'slack' => [
             'driver' => 'slack',
             'url' => env('LOG_SLACK_WEBHOOK_URL'),
-<<<<<<< HEAD
-<<<<<<< HEAD
-            'username' => env('LOG_SLACK_USERNAME', 'Laravel Log'),
-=======
             'username' => env('LOG_SLACK_USERNAME', env('APP_NAME', 'Laravel')),
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
-            'username' => env('LOG_SLACK_USERNAME', env('APP_NAME', 'Laravel')),
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'emoji' => env('LOG_SLACK_EMOJI', ':boom:'),
             'level' => env('LOG_LEVEL', 'critical'),
             'replace_placeholders' => true,
@@ -114,23 +98,10 @@ return [
             'driver' => 'monolog',
             'level' => env('LOG_LEVEL', 'debug'),
             'handler' => StreamHandler::class,
-<<<<<<< HEAD
-<<<<<<< HEAD
-            'formatter' => env('LOG_STDERR_FORMATTER'),
-            'with' => [
-                'stream' => 'php://stderr',
-            ],
-=======
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'handler_with' => [
                 'stream' => 'php://stderr',
             ],
             'formatter' => env('LOG_STDERR_FORMATTER'),
-<<<<<<< HEAD
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
-=======
->>>>>>> f4a4ab2 (Update tampilan dashboard, rak, auth, dan background gudang)
             'processors' => [PsrLogMessageProcessor::class],
         ],
 
