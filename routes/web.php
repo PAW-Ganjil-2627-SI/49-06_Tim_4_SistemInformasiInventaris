@@ -48,3 +48,13 @@ Route::middleware('auth')->group(function () {
     // CRUD Armada Operasional
     Route::resource('kendaraan', VehicleAssetController::class);
 });
+
+//Halaman setelah login
+Route::middleware('auth')->group(function () {
+    Route::get('/barang', function () {
+        return view('dashboard');
+    })->name('barang');
+
+    Route::post('/logout', [AuthController::class, 'logout'])
+        ->name('logout');
+});
