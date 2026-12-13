@@ -15,7 +15,7 @@
             <!-- Navbar Utama -->
             <nav class="bg-white border-b border-gray-200 px-6 py-3 flex justify-between items-center shadow-sm">
                 <div class="flex items-center space-x-6">
-                    <a href="{{ route('dashboard') }}" class="font-bold text-lg text-gray-800">Gudang</a>
+                    <a href="{{ route('dashboard') }}" class="font-bold text-lg text-gray-800">Sistem Informasi Inventaris</a>
                     <a href="{{ route('dashboard') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Dashboard</a>
                     <a href="{{ route('barang.index') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Barang</a>
                     <a href="{{ route('vendor.index') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Vendor</a>

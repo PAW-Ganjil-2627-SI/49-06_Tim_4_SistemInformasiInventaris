@@ -49,7 +49,7 @@
 
                 <div>
                     <label for="kontak">Kontak PIC</label>
-                    <input type="text" id="kontak" name="kontak"
+                    <input type="number" id="kontak" name="kontak"
                         value="{{ old('kontak') }}" required>
                 </div>
 
