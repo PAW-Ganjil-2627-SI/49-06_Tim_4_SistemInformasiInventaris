@@ -29,6 +29,6 @@ class VehicleAssetPolicy
 
     public function delete(User $user, VehicleAsset $vehicleAsset): bool
     {
-        return $user->role === 'admin';
+        return strtolower(trim((string) $user->role)) === 'admin';
     }
 }
