@@ -8,9 +8,15 @@ use Illuminate\Http\Request;
 class RakController extends Controller
 {
     // Menampilkan daftar data rak
-    public function index()
+    public function index(Request $request)
     {
-        $rak = Rak::all();
+        $rak = DB:: table ('rak')->get();
+        $query = DB::table('rak.index')->orderByDesc('id');
+        if ($request->filled('rak_id')){
+            $query->where('rak_id',
+            $request->query('rak_id'));
+        }
+        $rak = $query->get();
         return view('rak.index', compact('rak'));
     }
 
