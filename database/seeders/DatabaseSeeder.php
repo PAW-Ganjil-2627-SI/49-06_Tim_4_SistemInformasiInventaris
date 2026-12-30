@@ -2,10 +2,8 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -16,13 +14,12 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        User::updateOrCreate(
-            ['email' => 'radit@example.com'],
-            [
-                'name' => 'radit',
-                'password' => Hash::make('radit123'),
-                'role' => 'admin',
-            ]
-        );
+        $this->call([
+            UserSeeder::class,
+            RakSeeder::class,
+            BarangSeeder::class,
+            VendorSeeder::class,
+            VehicleAssetSeeder::class,
+        ]);
     }
 }

@@ -190,5 +190,13 @@ class ModulesTest extends TestCase
             'email' => 'radit@example.com',
             'role' => 'admin',
         ]);
+        $this->assertDatabaseHas('users', [
+            'email' => 'petugas@example.com',
+            'role' => 'petugas',
+        ]);
+        $this->assertDatabaseCount('rak', 5);
+        $this->assertDatabaseCount('barang', 5);
+        $this->assertDatabaseCount('vendor', 4);
+        $this->assertDatabaseCount('vehicle_asset', 4);
     }
 }
